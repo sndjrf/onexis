@@ -43,3 +43,9 @@ The **Network** page tells you if your WiFi is fast enough, and the **Controller
 - The installed app checks here for new versions and asks before updating. You can also check yourself in **Settings > Updates**.
 - Uninstalling removes your settings and paired devices too.
 - The app is in English and Indonesian. You can switch in **Settings > General**.
+
+## Credits
+
+Onexis uses [Tauri](https://tauri.app), [ViGEmBus](https://github.com/nefarius/ViGEmBus) by Nefarius, and the [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) font. The iPhone page uses [UxPlay](https://github.com/FDH2/UxPlay), [GStreamer](https://gstreamer.freedesktop.org), and [FFmpeg](https://ffmpeg.org) as a separate download.
+
+Onexis is not affiliated with Apple, Microsoft, or Sony. AirPlay and iPhone are trademarks of Apple Inc.
